@@ -100,3 +100,4 @@ C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate\obj\Debug\net10.0
 C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate\obj\Debug\net10.0\MonBoilerplate.pdb
 C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate\obj\Debug\net10.0\MonBoilerplate.genruntimeconfig.cache
 C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate\obj\Debug\net10.0\ref\MonBoilerplate.dll
+C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate\obj\Debug\net10.0\MonBoilerplate.sourcelink.json

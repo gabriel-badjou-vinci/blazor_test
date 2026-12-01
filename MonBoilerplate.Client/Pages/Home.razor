@@ -20,11 +20,41 @@
 {
     <p>@contacts[i].FirstName</p>
 }
+<br>
+<input type="checkbox" @onchange="@(() => { DisplayAllEmail = !DisplayAllEmail; })"/><label>Montrer tt les emails</label>
+<br>
+@* un bind fait la même chose mais plus court *@
+<input type="checkbox" @bind="DisplayAllEmail"/><label>Montrer tt les emails</label>
+<br>
+@for(int i = 0; i < contacts.Count; i++)
+{
+    <Personne Name="@contacts[i].FirstName" Email="@contacts[i].Email" DisplayAllEmail="@DisplayAllEmail"/>
+}
+<br>
+@* ici c'est trois façons de faire la même chose *@
+<MyTextBox placeholder="Placeholder" type = "text" disabled="disabled" />
+<br>
+<MyTextBox @attributes="@(new Dictionary<string, object>
+    {
+        {"placeholder","Placeholder"},
+        {"type", "text"},
+        {"disabled","disabled"}
+    })"/>
+<MyTextBox @attributes="@MyTextBoxAttributes"/>
+
 
 @code{
     private string username = "john";
     private List<String> names = new();
     private List<Contact> contacts = new();
+    private Dictionary <string, object> MyTextBoxAttributes = new Dictionary<string, object>
+    {
+        {"placeholder","Placeholder"},
+        {"type", "text"},
+        {"disabled","disabled"}
+    };
+    private bool DisplayAllEmail = false;
+
     protected override void OnInitialized()
     {
         base.OnInitialized();

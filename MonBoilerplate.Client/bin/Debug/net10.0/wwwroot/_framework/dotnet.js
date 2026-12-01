@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "MonBoilerplate.Client",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-erhXTdOxbz+BuCPtRUruZbX/ZqT6vOzfTLhVSqmX6Mg=",
+    "hash": "sha256-/royST2vSy41TP0T1PQqkDxzCNO/iATrKb7AauzJQdQ=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.6ilbvndvcf.js"
@@ -1242,16 +1242,16 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "MonBoilerplate.Client.wasm",
-        "name": "MonBoilerplate.Client.420mzdrfpn.wasm",
-        "hash": "sha256-zHC88h5SsQle4n8QUDtVPt/kJ3Oe9fro/50dhAcTP2s=",
+        "name": "MonBoilerplate.Client.w7kulv5pmy.wasm",
+        "hash": "sha256-3GKntBnOKjdrZ0ahMTYidOincx1nk5KK1IHINoFZY7I=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "MonBoilerplate.Client.pdb",
-        "name": "MonBoilerplate.Client.r9lymbs3q2.pdb",
-        "hash": "sha256-LwKkYVWazooBs9MlrqgrDolSJ8TyMFOWl2UcloAU5qw=",
+        "name": "MonBoilerplate.Client.allhfqnbq9.pdb",
+        "hash": "sha256-js52IqRLltoQYq4+zo7y0JhGYgmlmsFVVfvUNypp3Bg=",
         "cache": "force-cache"
       }
     ],
