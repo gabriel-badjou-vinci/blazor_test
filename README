@@ -1,0 +1,12 @@
+j'ai installé .net version 1O
+winget install Microsoft.DotNet.SDK.10
+
+j'ai généré un boilerplate de base en faisant
+dotnet new blazor -n MonBoilerplate --interactivity Auto --all-interactive
+
+et on le lance comme ca 
+dotnet run --project MonBoilerplate/MonBoilerplate.csproj
+
+j'ai installé l'extansion C# dev kit
+
+quand on veut importer un model on le met dans _Imports.razor 

@@ -1,0 +1,62 @@
+﻿@page "/"
+@page "/home"
+
+<PageTitle>Home</PageTitle>
+
+<h1>Hello, world!</h1>
+
+<button @onclick="changeName">changer le nom</button>
+
+<p>@getNom()</p>
+<p>@username</p>
+<br>
+@foreach(var name in names)
+{
+ <p>@name</p>;
+ <p>@((MarkupString)name)</p>;
+}
+<br>
+@for(int i = 0; i < contacts.Count; i++)
+{
+    <p>@contacts[i].FirstName</p>
+}
+
+@code{
+    private string username = "john";
+    private List<String> names = new();
+    private List<Contact> contacts = new();
+    protected override void OnInitialized()
+    {
+        base.OnInitialized();
+        names = new List<string>
+        {
+            "<b>nom1</b>",
+            "<i>nom2</i>",
+            "nom3",
+        };
+        contacts = new List<Contact>
+        {
+            @* les deux manieres fonctionnent *@
+            new() { FirstName = "Alice", LastName = "Martin", Email = "alice@exemple.com" },
+            new Contact { FirstName = "Bob", LastName = "Dupont", Email = "bob@exemple.com" }
+        };
+    }
+    
+    private String getNom()
+    {
+        return username;
+    } 
+
+    private void changeName()
+    {
+        @if(username == "john")
+        {
+            username = "bob";
+        }
+        else
+        {
+            username = "john";
+        }
+
+    }
+}

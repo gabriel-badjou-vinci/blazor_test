@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "DR6L2umoBlA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\gabri\\vinci\\PFE\\exemple\\MonBoilerplate\\MonBoilerplate\\MonBoilerplate.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gabri\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.15\\microsoft.aspnetcore.app.internal.assets.10.0.15.nupkg.sha512",
+    "C:\\Users\\gabri\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly\\10.0.15\\microsoft.aspnetcore.components.webassembly.10.0.15.nupkg.sha512",
+    "C:\\Users\\gabri\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.server\\10.0.15\\microsoft.aspnetcore.components.webassembly.server.10.0.15.nupkg.sha512",
+    "C:\\Users\\gabri\\.nuget\\packages\\microsoft.jsinterop.webassembly\\10.0.15\\microsoft.jsinterop.webassembly.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
