@@ -10,25 +10,45 @@
 <p>@getNom()</p>
 <p>@username</p>
 <br>
-@foreach(var name in names)
+
+@* j'ai mis le if car il y a un await dans le OnInitializedAsync (c'est comme un useEffect) *@
+@if(names.Count == 0)
 {
- <p>@name</p>;
- <p>@((MarkupString)name)</p>;
+   <p>Chargement...</p> 
 }
+else
+{
+    foreach(var name in names)
+    {
+        <p>@name</p>;
+        @* MarkupString permet d'interpréter les balises*@
+        <p>@((MarkupString)name)</p>;
+    }
+}
+
 <br>
-@for(int i = 0; i < contacts.Count; i++)
+@if (contacts.Count == 0)
 {
-    <p>@contacts[i].FirstName</p>
+    <p>Chargement...</p>
 }
+else
+{
+    for(int i = 0; i < contacts.Count; i++)
+    {
+        <p>@contacts[i].FirstName</p>
+    }
+}
+
 <br>
 <input type="checkbox" @onchange="@(() => { DisplayAllEmail = !DisplayAllEmail; })"/><label>Montrer tt les emails</label>
 <br>
 @* un bind fait la même chose mais plus court *@
 <input type="checkbox" @bind="DisplayAllEmail"/><label>Montrer tt les emails</label>
 <br>
+@* ici le bouton delete ne va pas fonctionner car on n'y a pas transmit la callback *@
 @for(int i = 0; i < contacts.Count; i++)
 {
-    <Personne Name="@contacts[i].FirstName" Email="@contacts[i].Email" DisplayAllEmail="@DisplayAllEmail"/>
+    <Personne Contact="@contacts[i]" DisplayAllEmail="@DisplayAllEmail"/>
 }
 <br>
 @* ici c'est trois façons de faire la même chose *@
@@ -42,8 +62,22 @@
     })"/>
 <MyTextBox @attributes="@MyTextBoxAttributes"/>
 
+@foreach(var contact in contacts)
+{
+    <Personne Contact="@contact" DeleteCurrentPersonne="@DeleteContact"/>
+}
+
+<Prender>
+    <option1>
+        <span>qqch option 1</span>
+    </option1>
+    <option2>
+        <span>autre chose option 2</span>
+    </option2>
+</Prender>
 
 @code{
+    
     private string username = "john";
     private List<String> names = new();
     private List<Contact> contacts = new();
@@ -55,9 +89,11 @@
     };
     private bool DisplayAllEmail = false;
 
-    protected override void OnInitialized()
+    @* on peut aussi faire un protected override Task OnInitializedAsync *@
+    protected async override Task OnInitializedAsync()
     {
-        base.OnInitialized();
+        await base.OnInitializedAsync();
+        await Task.Delay(5000);
         names = new List<string>
         {
             "<b>nom1</b>",
@@ -70,7 +106,24 @@
             new() { FirstName = "Alice", LastName = "Martin", Email = "alice@exemple.com" },
             new Contact { FirstName = "Bob", LastName = "Dupont", Email = "bob@exemple.com" }
         };
+        
     }
+    @* protected override void OnInitialized()
+    {
+        base.OnInitialized();
+        names = new List<string>
+        {
+            "<b>nom1</b>",
+            "<i>nom2</i>",
+            "nom3",
+        };
+        contacts = new List<Contact>
+        {
+            les deux manieres fonctionnent 
+            new() { FirstName = "Alice", LastName = "Martin", Email = "alice@exemple.com" },
+            new Contact { FirstName = "Bob", LastName = "Dupont", Email = "bob@exemple.com" }
+        };
+    } *@
     
     private String getNom()
     {
@@ -88,5 +141,10 @@
             username = "john";
         }
 
+    }
+
+    private void DeleteContact(Contact contact)
+    {
+        contacts.Remove(contact);
     }
 }

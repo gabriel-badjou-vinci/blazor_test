@@ -1,0 +1,15 @@
+<p>
+
+    @option1
+    @option2
+
+</p>
+
+@code{
+    @* c'est comme un children sauf qu'on peut en avoir plusieurs *@
+    [Parameter]
+    public RenderFragment option1{ get; set; }
+
+    [Parameter]
+    public RenderFragment option2{ get; set; }
+}

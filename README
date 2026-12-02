@@ -10,3 +10,53 @@ dotnet run --project MonBoilerplate/MonBoilerplate.csproj
 j'ai installé l'extansion C# dev kit
 
 quand on veut importer un model on le met dans _Imports.razor 
+
+pour les commentaires quand on est dans @code il faut faire // 
+quand on est pas dedans on fait @* *@ 
+
+on déclare les variables et les parametres de composant dans le @code 
+
+Les exemples sont réparti sur 4 fichiers Personne.razor qui montre un composant, Contact.cs qui montre un modele et Prender.razor qui montre comment fonctionne le systeme de children
+et Home.razor qui montre une page avec différentes choses dedans
+
+Comment savoir quand mettre un @
+
+On appelle markup tout ce qui se trouve en dehors du @code{}.
+
+Dans le markup, on met @ pour entrer dans le C# :
+- afficher une variable : <p>@username</p>
+- appeler une méthode : <p>@getNom()</p>
+- faire une expression avec espaces/opérateurs : <p>@(a + b)</p>
+- utiliser une structure de contrôle : @if(){}, @foreach(){}
+- passer une variable à un composant : <Personne Contact="@contact" />
+  (sans @, la valeur est traitée comme du texte)
+
+    Tandis que dans @code{} on écris du c# donc il n'y a pas besoin de mettre des @ 
+    Dans les accolades d'un @foreach ou @if, on est aussi en C#
+
+    attention quand on ecris une balise meme si on est dans un foreach il faut remettre un @ car la balise nous fait repasser en markup ex
+    @foreach (var name in names)
+    {
+        if () {}          ici pas de @ car on est dans l'accolade du foreach
+        <p>Nom : @name</p>      la balise fait repasser en markup donc il faut remettre @
+    }
+
+en blazor quand on modifie un champ le rerendu se fait automatiquement
+
+React	                                    Blazor
+useEffect(..., [])	                        OnInitialized / OnInitializedAsync
+useEffect(..., [prop])                      OnParametersSet / OnParametersSetAsync
+useEffect sans tableau (après chaque rendu)	OnAfterRender / OnAfterRenderAsync
+useState + setter	                        un simple champ, puis rafraîchissement automatique
+
+En React
+const [username, setUsername] = useState("john");
+setUsername("bob");   // le setter déclenche le re-rendu
+
+En Blazor
+private string username = "john";
+
+private void changeName()
+{
+    username = "bob";   // on modifie directement, pas de setter
+}

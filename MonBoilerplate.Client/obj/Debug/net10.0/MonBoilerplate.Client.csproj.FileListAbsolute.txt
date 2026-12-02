@@ -1075,10 +1075,10 @@ C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\
 C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\net10.0\MonBoilerplate.Client.pdb
 C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\net10.0\ref\MonBoilerplate.Client.dll
 C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\net10.0\MonBoilerplate.Client.sourcelink.json
-C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\bin\Debug\net10.0\wwwroot\_framework\MonBoilerplate.Client.w7kulv5pmy.wasm
-C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\bin\Debug\net10.0\wwwroot\_framework\MonBoilerplate.Client.allhfqnbq9.pdb
-C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\bin\Debug\net10.0\wwwroot\_framework\MonBoilerplate.Client.w7kulv5pmy.wasm.gz
-C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\bin\Debug\net10.0\wwwroot\_framework\MonBoilerplate.Client.allhfqnbq9.pdb.gz
-C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\net10.0\compressed\kux5r7f4uh-{0}-w7kulv5pmy-w7kulv5pmy.gz
-C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\net10.0\compressed\gvu0n9mukd-{0}-allhfqnbq9-allhfqnbq9.gz
-C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\net10.0\compressed\n0pui6uw1f-{0}-scwfifaqh7-scwfifaqh7.gz
+C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\bin\Debug\net10.0\wwwroot\_framework\MonBoilerplate.Client.5seexclncb.wasm
+C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\bin\Debug\net10.0\wwwroot\_framework\MonBoilerplate.Client.2v7rob8835.pdb
+C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\bin\Debug\net10.0\wwwroot\_framework\MonBoilerplate.Client.5seexclncb.wasm.gz
+C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\bin\Debug\net10.0\wwwroot\_framework\MonBoilerplate.Client.2v7rob8835.pdb.gz
+C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\net10.0\compressed\kux5r7f4uh-{0}-5seexclncb-5seexclncb.gz
+C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\net10.0\compressed\gvu0n9mukd-{0}-2v7rob8835-2v7rob8835.gz
+C:\Users\gabri\vinci\PFE\exemple\MonBoilerplate\MonBoilerplate.Client\obj\Debug\net10.0\compressed\n0pui6uw1f-{0}-a0iu1w4484-a0iu1w4484.gz
